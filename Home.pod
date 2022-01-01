@@ -1,0 +1,7 @@
+=head1 Welcome to the People-System wiki!
+=head2 The code link is here:L<https://github.com/theneedcharspupil/People-System.git|https://github.com/theneedcharspupil/People-System.git>
+=head3 This personnel record system is very different from many systems on the Internet
+=head3 It uses Excel to store data
+=head3 The data will not disappear automatically at the end of the program
+
+=head3                                                                   ——Author 2022.1.1
